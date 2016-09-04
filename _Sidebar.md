@@ -1,2 +1,2 @@
-- [[Home]]
-- [[Ynews]]
+- [[Home]] [:pencil:](https://github.com/r-takahama/Memo/wiki/Home/_edit)
+- [[Ynews]] [:pencil:](https://github.com/r-takahama/Memo/wiki/Ynews/_edit)
