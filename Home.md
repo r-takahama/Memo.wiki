@@ -12,6 +12,8 @@ Welcome to the Memo wiki!
     - ミーティングの内容
     - 実行したコード
     - 実行例 など
+- 以下の参考リンクに従ってカスタマイズする
+    - 参考: [GitHub Wiki (personal plan)を個人用Wikiとして使ってみた話](http://muziyoshiz.hatenablog.com/entry/2015/08/19/013124)
 - 各ページの最初には h2 で「概要」という項目を設け、そのページに何が書いてあるのかを1-2行でまとめる
     - 参考: [社内Wikiに情報を書くときに守ってほしい、たったひとつのルール](http://muziyoshiz.hatenablog.com/entry/2016/04/25/015644)
     - 参考リンクでは「このページについて」となっているが、ここでは「概要」とする
