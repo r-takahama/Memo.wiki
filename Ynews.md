@@ -24,3 +24,4 @@
 - [[Ynews_20160822]]
 - [[Ynews_20160908_小西さんデータ読み込み方]]
 - [[Ynews_20160909_YahooMTG議事録]]
+- [[Ynews_20160923_scikit-learnのAdaBoost読んだ]]
