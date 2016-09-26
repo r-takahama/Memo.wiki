@@ -1,1 +1,1 @@
-https://github.com/r-takahama/Memo/wiki/images/Ynews_alpha_graph.png
+![](https://github.com/r-takahama/Memo/wiki/images/Ynews_alpha_graph.png)
