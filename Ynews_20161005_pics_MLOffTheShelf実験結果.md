@@ -5,6 +5,7 @@ ML /w off-the-shelf
 ## 結果
 ※ Flock論文中では Accuracy = 0.69 と記載
 
+```
 n_components: 5
 DecisionTreeClassifier Train Score: 1.0
 DecisionTreeClassifier Test Score: 0.55
@@ -64,3 +65,4 @@ DecisionTreeClassifier Train Score: 1.0
 DecisionTreeClassifier Test Score: 0.54
 AdaBoostClassifier Train Score: 1.0
 AdaBoostClassifier Test Score: 0.585
+```
