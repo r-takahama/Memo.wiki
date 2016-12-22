@@ -28,3 +28,4 @@
 - [[Ynews_20160926_alphaのグラフ]]
 - [[Ynews_20161005_StdFlock_pics_GradientBoostingGridSearch結果]]
 - [[Ynews_20161005_pics_MLOffTheShelf実験結果]]
+- [[Ynews_20161222_WWW2017Review]]
