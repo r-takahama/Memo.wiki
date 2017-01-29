@@ -170,6 +170,62 @@ AdaBoostClassifier test Score: 0.835 (+/- 0.000)
 python Experiment_AdaFlock_Reviews.py  698.25s user 0.98s system 99% cpu 11:44.55 total
 ```
 
+```bash
+/Users/takahama/Development/ynews/src% time python Experiment_AdaFlock_Smiles.py
+20170129_StdFlock_Labels.csv
+n_iter = 1000, n_features = 10
+DecisionTreeClassifier Train Score: 0.831 (+/- 0.035)
+DecisionTreeClassifier Test Score: 0.623 (+/- 0.043)
+AdaBoostClassifier Train Score: 0.701 (+/- 0.036)
+AdaBoostClassifier test Score: 0.672 (+/- 0.038)
+n_iter = 1000, n_features = 20
+DecisionTreeClassifier Train Score: 0.975 (+/- 0.015)
+DecisionTreeClassifier Test Score: 0.628 (+/- 0.039)
+AdaBoostClassifier Train Score: 0.744 (+/- 0.026)
+AdaBoostClassifier test Score: 0.692 (+/- 0.028)
+n_iter = 1000, n_features = 30
+DecisionTreeClassifier Train Score: 0.997 (+/- 0.005)
+DecisionTreeClassifier Test Score: 0.635 (+/- 0.037)
+AdaBoostClassifier Train Score: 0.770 (+/- 0.023)
+AdaBoostClassifier test Score: 0.698 (+/- 0.025)
+n_iter = 1000, n_features = 40
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.002)
+DecisionTreeClassifier Test Score: 0.637 (+/- 0.035)
+AdaBoostClassifier Train Score: 0.792 (+/- 0.022)
+AdaBoostClassifier test Score: 0.702 (+/- 0.024)
+n_iter = 1000, n_features = 50
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.000)
+DecisionTreeClassifier Test Score: 0.641 (+/- 0.033)
+AdaBoostClassifier Train Score: 0.810 (+/- 0.022)
+AdaBoostClassifier test Score: 0.705 (+/- 0.022)
+n_iter = 1000, n_features = 60
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.000)
+DecisionTreeClassifier Test Score: 0.646 (+/- 0.035)
+AdaBoostClassifier Train Score: 0.828 (+/- 0.021)
+AdaBoostClassifier test Score: 0.709 (+/- 0.022)
+n_iter = 1000, n_features = 70
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.000)
+DecisionTreeClassifier Test Score: 0.652 (+/- 0.036)
+AdaBoostClassifier Train Score: 0.844 (+/- 0.020)
+AdaBoostClassifier test Score: 0.713 (+/- 0.021)
+n_iter = 1000, n_features = 80
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.000)
+DecisionTreeClassifier Test Score: 0.659 (+/- 0.032)
+AdaBoostClassifier Train Score: 0.861 (+/- 0.018)
+AdaBoostClassifier test Score: 0.717 (+/- 0.019)
+n_iter = 1000, n_features = 90
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.000)
+DecisionTreeClassifier Test Score: 0.666 (+/- 0.027)
+AdaBoostClassifier Train Score: 0.876 (+/- 0.015)
+AdaBoostClassifier test Score: 0.720 (+/- 0.018)
+n_iter = 1000, n_features = 100
+DecisionTreeClassifier Train Score: 1.000 (+/- 0.000)
+DecisionTreeClassifier Test Score: 0.669 (+/- 0.018)
+AdaBoostClassifier Train Score: 0.880 (+/- 0.000)
+AdaBoostClassifier test Score: 0.715 (+/- 0.000)
+python Experiment_AdaFlock_Smiles.py  553.64s user 3.94s system 97% cpu 9:31.72 total
+```
+
 ## 実験結果 (`n_iter = 100`)
 ```bash
 /Users/takahama/Development/ynews/src% time python Experiment_AdaFlock_Pics.py
